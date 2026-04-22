@@ -26,32 +26,32 @@ browser, you will then be able to sort the table columns.
 These are externally available HWRNGs that you can plug into your computer,
 usually via USB, but PCIe, network, and even old-school DE-9 serial.
 
-| Builder                 | Model                   | Interface  | Price         | Mbps          | Entropy                             | Hardware     | Software              |
+| Builder ↕               | Model ↕                 | Interface ↕ | Price ↕      | Mbps ↕        | Entropy ↕                           | Hardware ↕   | Software ↕            |
 | ----------------------- | ----------------------- | :--------: | :-----------: | :-----------: | ----------------------------------- | ------------ | --------------------- |
 | Altus Metrum            | [ChaosKey 1.0]          | USB        | [$40][6ea7]   | [10][00dc]    | [Reverse biased p-n junction][00dc] | [Open][88f0] | [GPLv2][f4bd]         |
-| Araneus                 | [Alea II]               | USB        | [€109][e0f5]  | [0.1][84f9]   | [Reverse biased p-n junction][84f9] | Closed       | Proprietary           |
+| Araneus                 | [Alea II] (discontinued) | USB       | ~~[€109][e0f5]~~ | [0.1][84f9]   | [Reverse biased p-n junction][84f9] | Closed       | Proprietary           |
 | Bitbabbler              | [BitBabbler Black]      | USB        | [$49][d312]   | [0.65][7859]  | [Shot noise][22bb]                  | Closed       | [GPLv2][043f]         |
 | Bitbabbler              | [BitBabbler White]      | USB        | [$199][d312]  | [2.5][deb1]   | [Shot noise][22bb]                  | Closed       | [GPLv2][043f]         |
-| Comscire                | [PQ128MS]               | USB        | [$1845][6b64] | [128][6b64]   | [Shot noise][6b64]                  | Closed       | Proprietary           |
-| Comscire                | [PQ32MS]                | USB        | [$1445][e967] | [32][e967]    | [Shot noise][e967]                  | Closed       | Proprietary           |
-| Comscire                | [PQ32MU]                | USB        | [$1095][ecdb] | [32][ecdb]    | [Shot noise][ecdb]                  | Closed       | Proprietary           |
-| Comscire                | [PQ4000KSI]             | USB        | [$765][f06c]  | [4][f06c]     | [Shot noise][f06c]                  | Closed       | Proprietary           |
-| Comscire                | [PQ4000KS]              | USB        | [$795][c384]  | [4][c384]     | [Shot noise][c384]                  | Closed       | Proprietary           |
+| Comscire                | [PQ128MS] (discontinued)   | USB     | ~~[$1845][6b64]~~ | [128][6b64]   | [Shot noise][6b64]                  | Closed       | Proprietary           |
+| Comscire                | [PQ32MS] (discontinued)    | USB     | ~~[$1445][e967]~~ | [32][e967]    | [Shot noise][e967]                  | Closed       | Proprietary           |
+| Comscire                | [PQ32MU] (discontinued)    | USB     | ~~[$1095][ecdb]~~ | [32][ecdb]    | [Shot noise][ecdb]                  | Closed       | Proprietary           |
+| Comscire                | [PQ4000KSI] (discontinued) | USB     | ~~[$765][f06c]~~  | [4][f06c]     | [Shot noise][f06c]                  | Closed       | Proprietary           |
+| Comscire                | [PQ4000KS] (discontinued)  | USB     | ~~[$795][c384]~~  | [4][c384]     | [Shot noise][c384]                  | Closed       | Proprietary           |
 | Flying Stone Technology | [NeuG]                  | USB        | [$50][c826]   | [0.640][229d] | [ADC noise][229d]                   | [Open][ffd7] | [GPLv3][ffd7]         |
 | Generic                 | [RTL-SDR] dongles       | USB        | [$22][269e]   | [2.8][086d]   | [Atmospheric noise][b331]           | Closed       | [GPLv3][b331]         |
 | Generic                 | Any webcam              | USB        | [$7][a173]    | [0.96][7767]  | [Image noise][aa8c]                 | Closed       | [Public domain][f717] |
-| IDQ                     | [Quantis USB]           | USB        | [€990][de84]  | [4][448b]     | [Beam splitter][3095]               | Closed       | Proprietary           |
-| IDQ                     | [Quantis PCIe-4M]       | PCIe       | [€1299][de84] | [4][448b]     | [Beam splitter][3095]               | Closed       | Proprietary           |
-| IDQ                     | [Quantis PCIe-16M]      | PCIe       | [€2990][de84] | [16][448b]    | [Beam splitter][3095]               | Closed       | Proprietary           |
+| IDQ                     | [Quantis USB] (discontinued) | USB    | ~~[€990][de84]~~ | [4][448b]     | [Beam splitter][3095]               | Closed       | Proprietary           |
+| IDQ                     | [Quantis PCIe-4M]       | PCIe       | ~~[€1299][de84]~~ | [4][a680]     | [Beam splitter][3095]               | Closed       | Proprietary           |
+| IDQ                     | [Quantis PCIe-16M]      | PCIe       | ~~[€2990][de84]~~ | [16][a680]    | [Beam splitter][3095]               | Closed       | Proprietary           |
 | IDQ                     | [Quantis Appliance 4M]  | Network    | N/A           | [4][f083]     | [Beam splitter][3095]               | Closed       | Proprietary           |
 | IDQ                     | [Quantis Appliance 16M] | Network    | N/A           | [16][f083]    | [Beam splitter][3095]               | Closed       | Proprietary           |
-| IDQ                     | [Quantis AIS31]         | PCIe & USB | N/A           | [0.075][f988] | [Beam splitter][3095]               | Closed       | Proprietary           |
+| IDQ                     | [Quantis AIS31] (discontinued) | PCIe & USB | N/A    | ~~[0.075][f988]~~ | [Beam splitter][3095]               | Closed       | Proprietary           |
 | Kidekin                 | [DigitalTRNG]           | USB        | N/A           | [2][5fa9]     | [Registerless LFSR][5fa9]           | Closed       | Proprietary           |
-| Moonbase Otago          | [OneRNG]                | USB        | [$40][fe95]   | [0.35][7e61]  | [Avalanche noise][1115]             | [Open][17a3] | [GPLv3][17a3]         |
+| Moonbase Otago          | [OneRNG]                | USB        | ~~[$40][fe95]~~ | [0.35][7e61]  | [Avalanche noise][1115]             | [Open][17a3] | [GPLv3][17a3]         |
 | Protego ST              | [SG100 Classic]         | Serial     | [€255][ded5]  | [0.115][ded5] | [Reverse biased zener diode][c6c8]  | Closed       | Proprietary           |
 | Protego ST              | [SG100 EVO-USB]         | USB        | [€279][b49e]  | [0.115][b49e] | [Reverse biased zener diode][c6c8]  | Closed       | Proprietary           |
 | Protego ST              | [SG100 EVO-USB CERT]    | USB        | [€530][edcd]  | [0.115][edcd] | [Reverse biased zener diode][c6c8]  | Closed       | Proprietary           |
-| QuintessenceLabs        | [qStream]               | Network    | N/A           | [1000][d37a]  | [Tunnel diode][2215]                | Closed       | Proprietary           |
+| QuintessenceLabs        | [qStream] (discontinued) | Network   | N/A           | ~~[1000][d37a]~~ | [Tunnel diode][2215]                | Closed       | Proprietary           |
 | Simtec Electronics      | [Entropy Key]           | USB        | [£36][7bd0]   | [0.032][a538] | [Reverse biased p-n junction][91fa] | Closed       | [MIT][e8cf]           |
 | TectroLabs              | [SwiftRNG-LE]           | USB        | [$149][b31f]  | [20][b31f]    | [Reverse biased Zener diode][b31f]  | Closed       | Proprietary           |
 | TectroLabs              | [SwiftRNG]              | USB        | [$249][b31f]  | [100][b31f]   | [Reverse biased Zener diode][b31f]  | Closed       | Proprietary           |
@@ -69,12 +69,12 @@ These are generators that are on CPUs, either provided stand-alone, as in the
 case for Intel and AMD, or as part of a SoC as in the case of Raspberry Pi. They
 may also be components for breadboard, solder, or other engineering projects
 
-| Builder                 | Model                   | Interface  | Price         | Mbps          | Entropy                             | Hardware     | Software              |
+| Builder ↕               | Model ↕                 | Interface ↕ | Price ↕      | Mbps ↕        | Entropy ↕                           | Hardware ↕   | Software ↕            |
 | ----------------------- | ----------------------- | :--------: | :-----------: | :-----------: | ----------------------------------- | ------------ | --------------------- |
 | Generic                 | [STM32 Nucleo boards]   | USB        | [$10][95d6]   | 0.56          | ADC                                 | Closed       | GPLv3                 |
 | Intel                   | [Ivy Bridge]            | CPU        | Varies        | [3000][9c29]  | [Johnson-Nyquist noise][9c29]       | Mixed        | Mixed                 |
 | Raspberry Pi            | [Pi 1 Model B+]         | SoC        | $35           | [3.2][4596]   |                                     | Mixed        | Mixed                 |
-| Raspberry Pi            | [Pi 2 Model B]          | SoC        | $35           | [4.2][ade7]   |                                     | Mixed        | Mixed                 |
+| Raspberry Pi            | [Pi 2 Model B]          | SoC        | $35           | ~~[4.2][ade7]~~ |                                     | Mixed        | Mixed                 |
 | Raspberry Pi            | [Pi 3 Model B+]         | SoC        | $35           | 7             |                                     | Closed       | Proprietary           |
 | TRNG98                  | [TRNG9880]              | SMT        | €620          | 0.5           |                                     | Closed       | Proprietary           |
 
@@ -82,9 +82,9 @@ may also be components for breadboard, solder, or other engineering projects
 There are generators provided as part of HSMs, whether they are external USB
 devices, part of a smart device, or shipped in hardware for server platforms
 
-| Builder                 | Model                   | Interface  | Price         | Mbps          | Entropy                             | Hardware     | Software              |
+| Builder ↕               | Model ↕                 | Interface ↕ | Price ↕      | Mbps ↕        | Entropy ↕                           | Hardware ↕   | Software ↕            |
 | ----------------------- | ----------------------- | :--------: | :-----------: | :-----------: | ----------------------------------- | ------------ | --------------------- |
-| Nitrokey                | [Nitrokey HSM]          | USB        | [€59][d19b]   | 0.024         |                                     | Closed       | Mixed                 |
+| Nitrokey                | [Nitrokey HSM 2]        | USB        | [€59][d19b]   | 0.024         |                                     | [Open][1e3f] | Mixed                 |
 
 [//]: # (Reference links here- sorted by ID)
 [Alea II]: https://www.araneus.fi/products/alea2/en/
@@ -96,20 +96,20 @@ devices, part of a smart device, or shipped in hardware for server platforms
 [Infinite Noise]: https://www.tindie.com/products/WaywardGeek/infinite-noise-true-random-number-generator/
 [Ivy Bridge]: https://en.wikipedia.org/wiki/Ivy_Bridge_(microarchitecture)
 [NeuG]: https://www.gniibe.org/category/fst-01.html
-[Nitrokey HSM]: https://shop.nitrokey.com/shop/product/nitrokey-hsm-7
+[Nitrokey HSM 2]: https://shop.nitrokey.com/shop/nkhs2-nitrokey-hsm-2-7
 [OneRNG]: http://onerng.info/
-[Pi 1 Model B+]: https://www.raspberrypi.org/products/raspberry-pi-1-model-b-plus/
-[Pi 2 Model B]: https://www.raspberrypi.org/products/raspberry-pi-2-model-b/
-[Pi 3 Model B+]: https://www.raspberrypi.org/products/raspberry-pi-3-model-b-plus/
+[Pi 1 Model B+]: https://www.raspberrypi.com/products/raspberry-pi-1-model-b-plus/
+[Pi 2 Model B]: https://www.raspberrypi.com/products/raspberry-pi-2-model-b/
+[Pi 3 Model B+]: https://www.raspberrypi.com/products/raspberry-pi-3-model-b-plus/
 [PQ128MS]: https://comscire.com/product/pq128ms/
 [PQ32MS]: https://comscire.com/product/pq32ms/
 [PQ32MU]: https://comscire.com/product/pq32mu/
 [PQ4000KSI]: https://comscire.com/product/pq4000ksi/
 [PQ4000KS]: https://comscire.com/product/pq4000ks/
-[qStream]: https://www.quintessencelabs.com/products/qstream-quantum-true-random-number-generator/
+[qStream]: https://www.quintessencelabs.com/products#qrng
 [Quantis USB]: https://www.idquantique.com/random-number-generation/products/quantis-random-number-generator/
-[Quantis PCIe-4M]: https://www.idquantique.com/random-number-generation/products/quantis-random-number-generator/
-[Quantis PCIe-16M]: https://www.idquantique.com/random-number-generation/products/quantis-random-number-generator/
+[Quantis PCIe-4M]: https://www.idquantique.com/random-number-generation/products/quantis-qrng-pcie/
+[Quantis PCIe-16M]: https://www.idquantique.com/random-number-generation/products/quantis-qrng-pcie/
 [Quantis Appliance 4M]: https://www.idquantique.com/random-number-generation/products/quantis-rng-appliance/
 [Quantis Appliance 16M]: https://www.idquantique.com/random-number-generation/products/quantis-rng-appliance/
 [Quantis AIS31]: https://www.idquantique.com/random-number-generation/products/quantis-rng-appliance/
@@ -124,7 +124,7 @@ devices, part of a smart device, or shipped in hardware for server platforms
 [TRNG9803]: http://www.trng98.se/serial_trng_9803.html
 [TRNG9815]: http://www.trng98.se/usb_trng_9815.html
 [TRNG9880]: http://www.trng98.se/embedded_trng9880.html
-[TrueEntropy]: https://itunes.apple.com/us/app/trueentropy/id1299321174
+[TrueEntropy]: https://apps.apple.com/us/app/trueentropy/id1299321174
 [TrueRNG v2]: http://ubld.it/products/truerng-hardware-random-number-generator/
 [TrueRNG v3]: http://ubld.it/truerng_v3
 [TrueRNGpro]: http://ubld.it/products/truerngpro
@@ -136,7 +136,8 @@ devices, part of a smart device, or shipped in hardware for server platforms
 [1115]: http://www.moonbaseotago.com/onerng/theory.html
 [1499]: http://www.trng98.se/shop/product_info.php?products_id=34
 [17a3]: http://www.moonbaseotago.com/onerng/#license
-[2215]: https://www.quintessencelabs.com/press_release/quantum-tunneling-away-cyber-criminals/
+[1e3f]: https://github.com/Nitrokey/nitrokey-pro-hardware/
+[2215]: https://web.archive.org/web/20190824181038/https://www.quintessencelabs.com/press_release/quantum-tunneling-away-cyber-criminals/
 [229d]: https://www.gniibe.org/memo/development/gnuk/rng/neug.html
 [22bb]: http://www.bitbabbler.org/how.html
 [269e]: https://www.amazon.com/dp/B00P2UOU72/
@@ -160,9 +161,10 @@ devices, part of a smart device, or shipped in hardware for server platforms
 [88f0]: https://git.gag.com/?p=hw/chaoskey;a=blob_plain;f=License.pdf;hb=HEAD
 [91fa]: http://www.entropykey.co.uk/tech/
 [95d6]: https://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-eval-tools/stm32-mcu-eval-tools/stm32-mcu-nucleo/nucleo-f030r8.html#samplebuy-scroll
-[9c29]: https://software.intel.com/en-us/articles/intel-digital-random-number-generator-drng-software-implementation-guide
+[9c29]: https://www.intel.com/content/www/us/en/developer/articles/guide/intel-digital-random-number-generator-drng-software-implementation-guide.html
 [a173]: https://www.amazon.com/dp/B0072I2240/
 [a538]: https://pthree.org/2012/10/05/the-entropy-key/
+[a680]: https://www.idquantique.com/random-number-generation/products/quantis-qrng-pcie/
 [aa8c]: https://www.hindawi.com/journals/mpe/2013/285373/
 [ade7]: https://random-notes-of-a-sysadmin.blogspot.com/2016/04/is-raspberry-pi-suitable-and-safe-to.html
 [af49]: https://medium.com/vault12/how-to-get-true-randomness-from-your-apple-device-with-particle-physics-and-thermal-entropy-a9d47ca80c9b
@@ -172,7 +174,7 @@ devices, part of a smart device, or shipped in hardware for server platforms
 [c384]: https://comscire.com/product/pq4000ks/
 [c6c8]: https://docs.wixstatic.com/ugd/a434f2_15a22f7e064040ceafe58391d6c6e23f.pdf
 [c826]: https://shop.fsf.org/storage-devices/neug-usb-true-random-number-generator
-[d19b]: https://shop.nitrokey.com/shop/product/nitrokey-hsm-7
+[d19b]: https://shop.nitrokey.com/shop/nkhs2-nitrokey-hsm-2-7
 [d312]: http://www.bitbabbler.org/buy.html
 [d37a]: https://www.quintessencelabs.com/products/qstream-quantum-true-random-number-generator/
 [de84]: https://www.idquantique.com/shop/online-shop/
